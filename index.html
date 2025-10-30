@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simple Inventory</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Simple Inventory</h1>
+
+    <section class="form-section">
+      <h2>Add item</h2>
+      <form id="addForm">
+        <label>
+          Name
+          <input id="nameInput" type="text" placeholder="e.g. Apples" required>
+        </label>
+        <label>
+          Quantity
+          <input id="qtyInput" type="number" min="0" value="1" required>
+        </label>
+        <button type="submit">Add</button>
+      </form>
+    </section>
+
+    <section class="list-section">
+      <h2>Items</h2>
+      <div id="empty" class="empty">No items yet. Add one above.</div>
+      <table id="itemsTable" class="items" aria-live="polite">
+        <thead>
+          <tr><th>Name</th><th>Qty</th><th>Actions</th></tr>
+        </thead>
+        <tbody id="itemsBody">
+          <!-- items will be rendered here -->
+        </tbody>
+      </table>
+    </section>
+
+    <footer>
+      <button id="clearBtn" class="danger">Clear all</button>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
